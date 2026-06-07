@@ -1,0 +1,111 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #f5f8f3 0%, #eef4ea 100%);
+  color: #20311c;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #4b8742;
+  box-shadow: 0 8px 24px rgba(26, 53, 20, 0.14);
+}
+
+header h1 {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  text-align: center;
+  padding: 20px 10px;
+  letter-spacing: 0.08em;
+}
+
+.note-form {
+  width: min(560px, calc(100% - 32px));
+  margin: 40px 16px 28px;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 30px rgba(100, 100, 100, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.note-form input,
+.note-form textarea {
+  width: 100%;
+  border: none;
+  padding: 10px 4px;
+  outline: none;
+  font-size: 18px;
+  resize: none;
+  background: transparent;
+}
+
+.note-form input {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.note-form textarea {
+  min-height: 120px;
+}
+
+.note-form button {
+  margin-top: 8px;
+  background: #4b8742;
+  color: #fff;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.box {
+  box-shadow: 0 10px 24px rgba(100, 100, 100, 0.12);
+  padding: 16px;
+  width: min(300px, calc(100% - 32px));
+  margin: 0 16px 16px;
+  float: left;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.box h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.box p {
+  font-size: 1.05em;
+  margin-bottom: 28px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.box button {
+  background-color: #4b8742;
+  color: #fff;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .note-form {
+    margin-top: 24px;
+  }
+
+  .box {
+    float: none;
+    width: calc(100% - 32px);
+  }
+}
